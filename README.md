@@ -1,5 +1,7 @@
 ### CPU stats missing from the bar?
 
+<img width="172" height="37" alt="image" src="https://github.com/user-attachments/assets/ec69c4c6-5a35-41b9-aa95-f692b0cf87e7" />
+
 If the CPU stats don't show up in the bar, the script probably isn't executable. Fix it with:
 
 ```bash
