@@ -388,13 +388,13 @@ Item {
             colorizationColor: Commons.Color.notifications.text
           }
         }
-
+// style of the icon inside the notification card
         Rectangle {
           id: mask
           anchors.fill: parent
           visible: false
           layer.enabled: true
-          radius: Style.cornerRadius
+          radius: 0
           color: "black"
         }
       }
