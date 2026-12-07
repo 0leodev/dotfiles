@@ -61,5 +61,19 @@
       "right": []
     }
   },
-  "plugins": []
+  "plugins": [
+    { "id": "leo.lock" },
+    { "id": "leo.notifications" },
+    { "id": "leo.osd" }
+  ],
+  "disabledPlugins": [
+    "omarchy.lock",
+    "omarchy.notifications",
+    "omarchy.osd"
+  ],
+  "cloneSourceRestores": [
+    "leo.lock",
+    "leo.notifications",
+    "leo.osd"
+  ]
 }
