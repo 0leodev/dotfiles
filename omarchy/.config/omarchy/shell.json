@@ -6,7 +6,7 @@
   },
   "bar": {
     "position": "top",
-    "transparent": false,
+    "transparent": true,
     "centerAnchor": "",
     "id": "leo.island",
     "islands": {
@@ -63,8 +63,31 @@
           "showPercentage": true
         }
       ],
-      "right": []
+      "right": [],
+      "centerBegin": [],
+      "centerEnd": [],
+      "tray": []
     }
   },
-  "plugins": []
+  "plugins": [
+    {
+      "id": "leo.lock"
+    },
+    {
+      "id": "leo.notifications"
+    },
+    {
+      "id": "leo.osd"
+    }
+  ],
+  "disabledPlugins": [
+    "omarchy.lock",
+    "omarchy.notifications",
+    "omarchy.osd"
+  ],
+  "cloneSourceRestores": [
+    "leo.lock",
+    "leo.notifications",
+    "leo.osd"
+  ]
 }
