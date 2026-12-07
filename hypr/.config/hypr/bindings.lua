@@ -56,7 +56,10 @@ o.bind("SUPER + SHIFT + V", "Editor", "code")
 o.bind("SUPER + SHIFT + CTRL + S", "Signal", 'omarchy-launch-or-focus "^signal$" "uwsm-app -- signal-desktop"')
 
 -- Deepl: SUPER+SHIFT+T is free (no default)
-o.bind("SUPER + SHIFT + T", "Deepl", 'omarchy-launch-webapp "https://www.deepl.com/en/translator"')
+o.rebind("SUPER + SHIFT + T", "Deepl", 'omarchy-launch-webapp "https://www.deepl.com/en/translator"')
+
+-- BTOP: SUPER+SHIFT+B
+o.rebind("SUPER + SHIFT + B", "Activity", { tui = "btop" })
 
 -- Logitech MX Keys
 o.bind("Delete", nil, "voxtype record toggle")                        -- Dictation Button
