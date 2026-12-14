@@ -13,3 +13,15 @@ Then restart the bar to apply the change.
 ```bash
 omarchy restart shell
 ```
+
+### Customize dock bar
+
+Hide the bar when in home screen:
+```bash
+omarchy dock visibility hidden
+```
+
+Add a background card to the bar when in home screen:
+```bash
+omarchy dock background glassy
+```
