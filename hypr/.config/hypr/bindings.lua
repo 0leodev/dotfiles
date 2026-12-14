@@ -65,7 +65,13 @@ o.rebind("SUPER + SHIFT + B", "Activity", { tui = "btop" })
 o.bind("Delete", nil, "voxtype record toggle")                        -- Dictation Button
 o.bind("SUPER + SHIFT + CTRL + ALT + SPACE", nil, "omarchy-launch-walker -m symbols") -- Emoji Button
 
-
+-- SUPER + ALT + R Screenrecording No PRINT key on the MX Mechanical Mini, so Alt+Print is unreachable.
+-- One key, three states:
+--   recording       -> stops, finalizes the mp4 (trim, loudnorm, faststart), toast with Open/Cut
+--   picker/starting -> cancels the pending start instead of opening the menu
+--   idle            -> opens the capture menu: no audio, desktop audio, +mic, +mic+webcam
+-- Saves to ~/Videos/screenrecording-YYYY-MM-DD_HH-MM-SS.mp4
+o.bind("SUPER + ALT + R", "Screenrecording", "omarchy-capture-screenrecording --stop-recording || omarchy-menu toggle trigger.capture.screenrecord")
 
 -- -- Application bindings
 -- o.bind("SUPER + RETURN", "Terminal", 'uwsm-app -- xdg-terminal-exec --dir="$(omarchy-cmd-terminal-cwd)"')
