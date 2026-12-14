@@ -61,7 +61,11 @@
           "showPercentage": true
         }
       ],
-      "right": []
+      "right": [
+        {
+          "id": "omarchy.media"
+        }
+      ],
     }
   },
   "plugins": [
