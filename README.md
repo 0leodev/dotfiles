@@ -1,4 +1,4 @@
-### CPU stats missing from the bar?
+# CPU stats missing from the bar?
 
 <img width="172" height="37" alt="image" src="https://github.com/user-attachments/assets/ec69c4c6-5a35-41b9-aa95-f692b0cf87e7" />
 
@@ -14,7 +14,7 @@ Then restart the bar to apply the change.
 omarchy restart shell
 ```
 
-### Customize dock bar
+# Customize dock bar
 
 Hide the bar when in home screen:
 ```bash
