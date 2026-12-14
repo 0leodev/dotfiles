@@ -52,7 +52,10 @@
         },
         {
           "id": "omarchy.audio"
-        },        
+        },
+        {
+          "id": "omarchy.media"
+        },           
         {
           "id": "cpu",
           "type": "qml",
