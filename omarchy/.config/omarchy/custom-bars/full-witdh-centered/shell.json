@@ -49,6 +49,9 @@
           "id": "omarchy.monitor"
         },
         {
+          "id": "omarchy.audio"
+        },      
+        {
           "id": "cpu",
           "type": "qml",
           "interval": 2
